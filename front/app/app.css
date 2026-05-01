@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-solata: Inconsolata, sans-serif;
+  --color-pale: #a4a4a4;
+  --color-grad-bright: #adc3d4;
+  --color-grad-dark: #616e79;
+  
+
+}
+
+html,
+body {
+  @apply bg-white dark:bg-gray-950;
+
+  @media (prefers-color-scheme: dark) {
+    color-scheme: dark;
+  }
+}
+
+.opacity-gradient {
+  mask-image: linear-gradient(to top, transparent 0%, white 80%);
+  -webkit-mask-image: linear-gradient(to top, transparent 0%, white 80%);
+}
+
+@font-face {
+  font-family: Inconsolata;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/Inconsolata-Regular.ttf");
+};
+
+@font-face {
+  font-family: Inconsolata;
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/Inconsolata-SemiBold.ttf");
+};
+
+@font-face {
+  font-family: Inconsolata;
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/fonts/Inconsolata-ExtraBold.ttf");
+};

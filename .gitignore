@@ -1,0 +1,8 @@
+.env
+.venv
+__pycache__
+temp
+/.react-router/
+/build/
+build
+client_secret.json
